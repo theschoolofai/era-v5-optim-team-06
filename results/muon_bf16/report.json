@@ -3,7 +3,7 @@
   "factory": "v5.optim.optim:Muon",
   "python": "3.12.12",
   "scope": "Single-process production Muon, stock NS. Eager and graph; CPU graph arm is eager fallback.",
-  "test_source_sha256": "08c70a4bf36d925f36c30e9e6f34464261e37feba45831a0bdad712692cf40b0",
+  "test_source_sha256": "014d9f943217c2af814fbccb0dc9a9c9ad0887f7cc6601d9f24becab7f7161c7",
   "production_optim_git_blob_sha256": "facfea69400e6a221787b93e82b7f1603a0af7dbe87df79e32406a63373279f2",
   "runs": [
     {
@@ -256,5 +256,8 @@
     "precision.txt": "810a15cee9d633afb115a0b369754107b7e2facff0821c80200c2532ee476faa"
   },
   "tested_revision": "b8973c0047c57f670e172ec422efba9634b46c42",
-  "raw_log_location": "Included in the pull request body under Captured output; raw text logs are not committed."
+  "raw_log_location": "Included in the pull request body under Captured output; raw text logs are not committed.",
+  "test_source_hash_basis": "SHA256 of committed Git blob bytes (LF), not platform checkout bytes.",
+  "tested_worktree_sha256": "08c70a4bf36d925f36c30e9e6f34464261e37feba45831a0bdad712692cf40b0",
+  "test_source_line_endings": "Validation used a CRLF checkout. Replacing CRLF with LF produces byte-for-byte identical content to the committed test. The original checkout hash is retained as tested_worktree_sha256; no test logic changed."
 }

@@ -92,3 +92,7 @@ Single-process Muon, stock NS only. ShardedMuon, OverlapMuon, ZeroMuon, distribu
 ## Basis
 
 Code contracts in v5/optim/optim.py: Muon, guarded_momentum_, zeropower_batched and _GraphCompute.load_state_dict. This extends the lab BF16 scaffold from f0276a64432f6e582fbe01863aaa190d7c1f9982. No additional paper/session citation is claimed.
+
+## Source hash convention
+
+`report.json.test_source_sha256` hashes the committed LF Git blob. `tested_worktree_sha256` preserves the original CRLF checkout hash used for validation. Normalizing CRLF to LF gives byte-for-byte equality with the committed file; test logic is unchanged.
