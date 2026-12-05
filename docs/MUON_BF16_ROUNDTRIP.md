@@ -39,13 +39,13 @@ Gradient addresses remain stable. CUDA graph cases assert capture before saving,
 
 ## Recorded results
 
-These runs used Python 3.12.12, PyTorch 2.6.0+cu118, four CPU Torch threads, and the production factory above. The new test was uncommitted during validation; report.json records its SHA256.
+These runs used Python 3.12.12, PyTorch 2.6.0+cu118, four CPU Torch threads, and the production factory above. The fresh runs used the committed test at b8973c0047c57f670e172ec422efba9634b46c42; report.json records its SHA256. Subsequent changes update only evidence and documentation.
 
 | Run | Result |
 | --- | --- |
-| cpu | 28 passed, 28 deselected in 5.59s |
-| cuda | 28 passed, 28 deselected in 11.81s |
-| combined | 56 passed in 12.74s |
+| cpu | 28 passed, 28 deselected in 5.01s |
+| cuda | 28 passed, 28 deselected in 11.05s |
+| combined | 56 passed in 11.69s |
 
 All selected cases passed with no skips or xfails. These are focused single-process tests, not the existing multi-rank gloo gates.
 
@@ -83,7 +83,7 @@ This deliberately loads a naturally FP32 checkpoint into BF16 parameters. It rep
 
 A temporary faulty loader clearing initialized tensor state after loading made all 12 positive CPU restore/continuation cases fail. No mutant optimizer code is included.
 
-Logs and machine-readable measurements are in results/muon_bf16/. Logs contain no personal checkout paths or hardware/machine identities. The report records the source revision, factory, environment, test hash and log hashes. Correctness-run durations are not optimizer speed measurements.
+Machine-readable measurements are in results/muon_bf16/report.json. Raw logs are included directly in the pull request body under Captured output and are not committed as text files. Logs contain no personal checkout paths or hardware/machine identities. The report records the source revision, factory, environment, test hash and log hashes. Correctness-run durations are not optimizer speed measurements.
 
 ## Limits
 

@@ -9,7 +9,7 @@
     {
       "mode": "cpu",
       "exit_code": 0,
-      "summary": "28 passed, 28 deselected in 5.59s",
+      "summary": "28 passed, 28 deselected in 5.01s",
       "pytest_args": [
         "tests/gates/test_muon_bf16_roundtrip.py",
         "-q",
@@ -25,7 +25,7 @@
     {
       "mode": "cuda",
       "exit_code": 0,
-      "summary": "28 passed, 28 deselected in 11.81s",
+      "summary": "28 passed, 28 deselected in 11.05s",
       "pytest_args": [
         "tests/gates/test_muon_bf16_roundtrip.py",
         "-q",
@@ -41,7 +41,7 @@
     {
       "mode": "combined",
       "exit_code": 0,
-      "summary": "56 passed in 12.74s",
+      "summary": "56 passed in 11.69s",
       "pytest_args": [
         "tests/gates/test_muon_bf16_roundtrip.py",
         "-q",
@@ -249,10 +249,12 @@
     "mutation_committed": false
   },
   "log_sha256": {
-    "combined.txt": "1685fe756a51fcdc5b6bb74c082a111fdbff0eb1d854187e5acee2a9e6b3774d",
-    "cpu.txt": "cb89ecfddc4dd4401360b9af87e0ca1a8866a61a8aa0759de594d78cf57255a1",
-    "cuda.txt": "ad2e3102ea67d868e72cb165dabc4b414f431b4683aef925252a43398ac4c68d",
-    "negative-control.txt": "ff1af4f2e51858eecbd372509d99ac6441ef0648be26922d98c14ea3ff786422",
-    "precision.txt": "c8946642f2f3ed16aecea5f1dd3f941c7b27cb53292e0adf34dd759fd0065eb2"
-  }
+    "combined.txt": "83901b9ead1fc11f883c7dbcd8e7e968aae302f89311e5db998276e346e48f5c",
+    "cpu.txt": "39ea701e1cb6b3034dd277062ec890bdbdfaff883a2a7bb3ae59e9b2bf180204",
+    "cuda.txt": "2250f77ead0603bd6546562b28349f469c5af37a5259b138b9c80fe03c5b4bfd",
+    "negative-control.txt": "6e7a79e8adcf09104c3135ff9828825e174f8ee11f6430ae02520bf7b43dc7fd",
+    "precision.txt": "810a15cee9d633afb115a0b369754107b7e2facff0821c80200c2532ee476faa"
+  },
+  "tested_revision": "b8973c0047c57f670e172ec422efba9634b46c42",
+  "raw_log_location": "Included in the pull request body under Captured output; raw text logs are not committed."
 }
