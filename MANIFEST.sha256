@@ -1,0 +1,14 @@
+768554b4e1f40f88b6860b55bbad7ef75c71c51808a7a44bfd1ff2451a176572  ./README.md
+2e75d7441b54608b0f8f88cbe30f4e280caa1efc0a51e330926e79b8494e79e3  ./tests/gates/test_muon_overlap_gloo.py
+2907712802afd32f06f07f200be0b4fb8524d5f29d68b38b84cfbe3d3da67e08  ./tests/gates/test_muon_overlap_h3.py
+75a59dfa5fde93471b33eb5d813afa12eb23d53c6870b124f193e3af8c5e6bcd  ./tests/gates/test_muon_shard_gloo.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./v5/__init__.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./v5/dist/__init__.py
+90a990d4b8b05ba1c1d28e68b18f262ef39029d92d8eadb80dd9f184b3b40e86  ./v5/dist/coll.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./v5/optim/__init__.py
+952be558deab48531bb1168534d719e66079505feafa7d81c88905d073dd3e7c  ./v5/optim/groups.py
+993a14354c0d626f038150e4de5bc9514c8cea63c47d2e51343f5668a4ca06ea  ./v5/optim/muon_overlap.py
+034b2f279c766534c42103c683255e6eaacc21ee5270afd1c42765161a7664de  ./v5/optim/muon_shard.py
+c0ac0450bccdf82db4cbc4c6b20d1c1be0ececec01f7021d323fedc996d5b578  ./v5/optim/muon_zero.py
+f6059bffce792197f43667d1e9c2f41cefac08aa27dab1df9147fc903125f904  ./v5/optim/ns_fast.py
+facfea69400e6a221787b93e82b7f1603a0af7dbe87df79e32406a63373279f2  ./v5/optim/optim.py
