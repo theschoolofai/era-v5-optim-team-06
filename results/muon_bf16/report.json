@@ -1,0 +1,258 @@
+{
+  "production_sha": "5784b1f0a3b7693324daf8df0c3928de7fe494c4",
+  "factory": "v5.optim.optim:Muon",
+  "python": "3.12.12",
+  "scope": "Single-process production Muon, stock NS. Eager and graph; CPU graph arm is eager fallback.",
+  "test_source_sha256": "08c70a4bf36d925f36c30e9e6f34464261e37feba45831a0bdad712692cf40b0",
+  "production_optim_git_blob_sha256": "facfea69400e6a221787b93e82b7f1603a0af7dbe87df79e32406a63373279f2",
+  "runs": [
+    {
+      "mode": "cpu",
+      "exit_code": 0,
+      "summary": "28 passed, 28 deselected in 5.59s",
+      "pytest_args": [
+        "tests/gates/test_muon_bf16_roundtrip.py",
+        "-q",
+        "-rP",
+        "-rs",
+        "--tb=short",
+        "-p",
+        "no:cacheprovider",
+        "-k",
+        "cpu"
+      ]
+    },
+    {
+      "mode": "cuda",
+      "exit_code": 0,
+      "summary": "28 passed, 28 deselected in 11.81s",
+      "pytest_args": [
+        "tests/gates/test_muon_bf16_roundtrip.py",
+        "-q",
+        "-rP",
+        "-rs",
+        "--tb=short",
+        "-p",
+        "no:cacheprovider",
+        "-k",
+        "cuda"
+      ]
+    },
+    {
+      "mode": "combined",
+      "exit_code": 0,
+      "summary": "56 passed in 12.74s",
+      "pytest_args": [
+        "tests/gates/test_muon_bf16_roundtrip.py",
+        "-q",
+        "-rP",
+        "-rs",
+        "--tb=short",
+        "-p",
+        "no:cacheprovider"
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "bf16_momentum_dtype": "torch.bfloat16",
+      "bf16_parameter_dtype": "torch.bfloat16",
+      "case": "rounding_locations",
+      "device": "cpu",
+      "factory": "v5.optim.optim:Muon",
+      "fp32_momentum_dtype": "torch.float32",
+      "fp32_update_to_bf16_rel": 0.0022859340944028543,
+      "initial_parameter_rounding_rel": 0.0021886062282121446,
+      "input_rounding_rel": 0.0022993118454022275,
+      "momentum_bf16_vs_fp32_rel": 0.0026999809373151845,
+      "nesterov_bf16_vs_fp32_rel": 0.0032435750455032373,
+      "ns_auto_dtype": "torch.bfloat16",
+      "ns_auto_vs_fp64_rel": 0.0860793531373264,
+      "ns_fp32_dtype": "torch.float32",
+      "ns_fp32_vs_fp64_rel": 7.777332831630302e-07,
+      "parameters_bf16_vs_fp32_rel": 0.004557007080996236,
+      "shape": [
+        7,
+        5
+      ]
+    },
+    {
+      "bf16_momentum_dtype": "torch.bfloat16",
+      "bf16_parameter_dtype": "torch.bfloat16",
+      "case": "rounding_locations",
+      "device": "cpu",
+      "factory": "v5.optim.optim:Muon",
+      "fp32_momentum_dtype": "torch.float32",
+      "fp32_update_to_bf16_rel": 0.0019684044784981564,
+      "initial_parameter_rounding_rel": 0.0021886062282121446,
+      "input_rounding_rel": 0.0022993118454022275,
+      "momentum_bf16_vs_fp32_rel": 0.0026999809373151845,
+      "nesterov_bf16_vs_fp32_rel": 0.0032435750455032373,
+      "ns_auto_dtype": "torch.bfloat16",
+      "ns_auto_vs_fp64_rel": 0.038543426609354066,
+      "ns_fp32_dtype": "torch.float32",
+      "ns_fp32_vs_fp64_rel": 9.654851034470697e-07,
+      "parameters_bf16_vs_fp32_rel": 0.005323440763547853,
+      "shape": [
+        5,
+        7
+      ]
+    },
+    {
+      "bf16_momentum_dtype": "torch.bfloat16",
+      "bf16_parameter_dtype": "torch.bfloat16",
+      "case": "rounding_locations",
+      "device": "cpu",
+      "factory": "v5.optim.optim:Muon",
+      "fp32_momentum_dtype": "torch.float32",
+      "fp32_update_to_bf16_rel": 0.0022859340944028543,
+      "initial_parameter_rounding_rel": 0.001890983278197281,
+      "input_rounding_rel": 0.0022993118454022275,
+      "momentum_bf16_vs_fp32_rel": 0.004386328021679664,
+      "nesterov_bf16_vs_fp32_rel": 0.004240725499608892,
+      "ns_auto_dtype": "torch.bfloat16",
+      "ns_auto_vs_fp64_rel": 0.0860793531373264,
+      "ns_fp32_dtype": "torch.float32",
+      "ns_fp32_vs_fp64_rel": 7.777332831630302e-07,
+      "parameters_bf16_vs_fp32_rel": 0.005203457722224115,
+      "shape": [
+        3,
+        7,
+        5
+      ]
+    },
+    {
+      "bf16_momentum_dtype": "torch.bfloat16",
+      "bf16_parameter_dtype": "torch.bfloat16",
+      "case": "rounding_locations",
+      "device": "cuda",
+      "factory": "v5.optim.optim:Muon",
+      "fp32_momentum_dtype": "torch.float32",
+      "fp32_update_to_bf16_rel": 0.002285790712889935,
+      "initial_parameter_rounding_rel": 0.0021886062282121446,
+      "input_rounding_rel": 0.0022993118454022275,
+      "momentum_bf16_vs_fp32_rel": 0.0026999809373151845,
+      "nesterov_bf16_vs_fp32_rel": 0.0032435750455032373,
+      "ns_auto_dtype": "torch.bfloat16",
+      "ns_auto_vs_fp64_rel": 0.0860793531373263,
+      "ns_fp32_dtype": "torch.float32",
+      "ns_fp32_vs_fp64_rel": 1.076582687995977e-06,
+      "parameters_bf16_vs_fp32_rel": 0.004557008526132572,
+      "shape": [
+        7,
+        5
+      ]
+    },
+    {
+      "bf16_momentum_dtype": "torch.bfloat16",
+      "bf16_parameter_dtype": "torch.bfloat16",
+      "case": "rounding_locations",
+      "device": "cuda",
+      "factory": "v5.optim.optim:Muon",
+      "fp32_momentum_dtype": "torch.float32",
+      "fp32_update_to_bf16_rel": 0.001969179797008692,
+      "initial_parameter_rounding_rel": 0.0021886062282121446,
+      "input_rounding_rel": 0.0022993118454022275,
+      "momentum_bf16_vs_fp32_rel": 0.0026999809373151845,
+      "nesterov_bf16_vs_fp32_rel": 0.0032435750455032373,
+      "ns_auto_dtype": "torch.bfloat16",
+      "ns_auto_vs_fp64_rel": 0.03854342660935186,
+      "ns_fp32_dtype": "torch.float32",
+      "ns_fp32_vs_fp64_rel": 1.2469488339341184e-06,
+      "parameters_bf16_vs_fp32_rel": 0.005323637790156451,
+      "shape": [
+        5,
+        7
+      ]
+    },
+    {
+      "bf16_momentum_dtype": "torch.bfloat16",
+      "bf16_parameter_dtype": "torch.bfloat16",
+      "case": "rounding_locations",
+      "device": "cuda",
+      "factory": "v5.optim.optim:Muon",
+      "fp32_momentum_dtype": "torch.float32",
+      "fp32_update_to_bf16_rel": 0.002285790712889935,
+      "initial_parameter_rounding_rel": 0.001890983278197281,
+      "input_rounding_rel": 0.0022993118454022275,
+      "momentum_bf16_vs_fp32_rel": 0.004386328021679664,
+      "nesterov_bf16_vs_fp32_rel": 0.004240725499608892,
+      "ns_auto_dtype": "torch.bfloat16",
+      "ns_auto_vs_fp64_rel": 0.0860793531373263,
+      "ns_fp32_dtype": "torch.float32",
+      "ns_fp32_vs_fp64_rel": 1.076582687995977e-06,
+      "parameters_bf16_vs_fp32_rel": 0.00520336035225578,
+      "shape": [
+        3,
+        7,
+        5
+      ]
+    },
+    {
+      "case": "fp32_checkpoint_into_bf16",
+      "changed_elements": 35,
+      "device": "cpu",
+      "factory": "v5.optim.optim:Muon",
+      "momentum_rel": 0.003255493692115535,
+      "restored_dtype": "torch.bfloat16",
+      "saved_dtype": "torch.float32",
+      "total_elements": 35
+    },
+    {
+      "case": "fp32_checkpoint_into_bf16",
+      "changed_elements": 35,
+      "device": "cuda",
+      "factory": "v5.optim.optim:Muon",
+      "momentum_rel": 0.003255493692115535,
+      "restored_dtype": "torch.bfloat16",
+      "saved_dtype": "torch.float32",
+      "total_elements": 35
+    }
+  ],
+  "environment": {
+    "torch": "2.6.0+cu118",
+    "cuda_runtime": "11.8",
+    "cuda_available": true,
+    "bf16_supported": true,
+    "pytest": "9.1.1"
+  },
+  "cpu_torch_threads": 4,
+  "tf32_for_fp32_matmul": false,
+  "precision_run": {
+    "pytest_args": [
+      "tests/gates/test_muon_bf16_roundtrip.py",
+      "-k",
+      "report",
+      "-q",
+      "-s",
+      "--tb=short",
+      "-p",
+      "no:cacheprovider"
+    ],
+    "exit_code": 0
+  },
+  "negative_control": {
+    "description": "temporary load_state_dict wrapper erases tensor state after ordinary loading",
+    "expected_exit_code": 1,
+    "observed_exit_code": 1,
+    "expected_failures": 12,
+    "result": "12 positive CPU restore/continuation cases failed as intended",
+    "pytest_args": [
+      "tests/gates/test_muon_bf16_roundtrip.py",
+      "-k",
+      "cpu and (roundtrip_preserves or resume_activates)",
+      "-q",
+      "--tb=line",
+      "-p",
+      "no:cacheprovider"
+    ],
+    "mutation_committed": false
+  },
+  "log_sha256": {
+    "combined.txt": "1685fe756a51fcdc5b6bb74c082a111fdbff0eb1d854187e5acee2a9e6b3774d",
+    "cpu.txt": "cb89ecfddc4dd4401360b9af87e0ca1a8866a61a8aa0759de594d78cf57255a1",
+    "cuda.txt": "ad2e3102ea67d868e72cb165dabc4b414f431b4683aef925252a43398ac4c68d",
+    "negative-control.txt": "ff1af4f2e51858eecbd372509d99ac6441ef0648be26922d98c14ea3ff786422",
+    "precision.txt": "c8946642f2f3ed16aecea5f1dd3f941c7b27cb53292e0adf34dd759fd0065eb2"
+  }
+}
